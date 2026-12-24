@@ -1,0 +1,194 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #111;
+}
+
+/* Parent Container */
+
+.parent {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* Job Card */
+
+.card {
+  width: 296px;
+  height: 350px;
+  flex-shrink: 0;
+
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 32px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Top Section */
+
+.card .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid #e5e5e5;
+  padding: 5px;
+}
+
+.top button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  background: transparent;
+  border: 1px solid #dedede;
+  border-radius: 6px;
+
+  padding: 4px 7px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #777;
+
+  cursor: pointer;
+}
+
+.top button svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Center Section */
+
+.card .center {
+  margin-top: 35px;
+}
+
+.center h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+}
+
+.center h3 span {
+  font-size: 9px;
+  font-weight: 400;
+  color: #999;
+}
+
+.center h2 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  color: #111;
+  margin-top: 3px;
+  white-space: nowrap;
+}
+
+.center > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.center h4 {
+  background-color: #e7e7e7;
+  color: #111;
+
+  font-size: 10px;
+  font-weight: 500;
+
+  padding: 5px 9px;
+  border-radius: 3px;
+}
+
+/* Bottom Section */
+
+.card .bottom {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid #dedede;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bottom h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111;
+}
+
+.bottom p {
+  font-size: 10px;
+  color: #999;
+  margin-top: 4px;
+}
+
+.bottom button {
+  background-color: #111;
+  color: #fff;
+
+  border: none;
+  border-radius: 7px;
+
+  padding: 9px 17px;
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.bottom button:hover {
+  background-color: #333;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  .parent {
+    padding: 20px;
+    justify-content: center;
+  }
+}
